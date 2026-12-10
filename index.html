@@ -1,10 +1,92 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=beranda.html">
-  <script>window.location.replace("beranda.html");</script>
-  <title>Benang Emas</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Benang Emas — kerajinan songket dan motif khas Melayu Riau, Pekanbaru.">
+<title>Benang Emas | Sehelai Benang Sejuta Makna</title>
+<style>
+:root{--maroon:#4b111c;--wine:#751e2d;--gold:#d5a928;--cream:#f6efe2;--ink:#351019;--white:#fff;}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:#261c1d;font-family:Arial,Helvetica,sans-serif;background:#fff}
+a{color:inherit;text-decoration:none} .site-header{position:sticky;top:0;z-index:10;background:var(--maroon);min-height:88px;padding:10px 2.2%;display:flex;align-items:center;gap:24px;box-shadow:0 2px 10px #0002}
+.logo{width:68px;height:68px;object-fit:contain;border-radius:50%;background:var(--cream);border:2px solid var(--gold)}
+.nav-pill{display:flex;gap:clamp(14px,2.2vw,34px);align-items:center;background:var(--cream);border-radius:50px;padding:14px 34px;margin-left:8px;color:var(--maroon);font-size:clamp(15px,1.7vw,23px);font-weight:700}
+.nav-pill a:hover,.nav-pill a.active{color:var(--wine);text-decoration:underline;text-underline-offset:6px}
+.contact-cta{margin-left:auto;background:var(--cream);color:var(--maroon);font-weight:700;border-radius:40px;padding:15px 25px;font-size:clamp(15px,1.7vw,22px)}
+.hero{min-height:360px;background:linear-gradient(90deg,#fff8 0%,#fff5 50%,#fff2 100%),url('assets/hero.jpg') center/cover;display:flex;align-items:center;padding:35px 4%;border:5px solid #fff}
+.hero-copy{max-width:620px;color:var(--maroon)} .eyebrow{font-size:17px;letter-spacing:1px;margin:0 0 10px} .hero h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,82px);line-height:.98;margin:0 0 18px} .hero p{font-family:Georgia,serif;font-size:25px;font-weight:bold;line-height:1.05;margin:0 0 22px}
+.btn{display:inline-block;background:var(--maroon);color:#fff;padding:14px 24px;border-radius:40px;font-family:Georgia,serif;font-weight:bold} .btn:hover{background:var(--gold);color:var(--maroon)}
+.features{background:var(--cream);display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding:28px 3.5%;text-align:center}
+.feature .symbol{font-size:42px;color:#21191a;line-height:1.2} .feature h3{font-size:16px;margin:8px 0 18px} .feature p{font-size:14px;line-height:1.5;margin:0}
+.stats{padding:36px 2%;display:grid;grid-template-columns:1fr 1fr;gap:22px;background:#fbf8f1 url('assets/motif.jpg') center/cover fixed}
+.stat{border-radius:28px;padding:26px 30px;min-height:190px;background:var(--cream);color:var(--maroon)} .stat.dark{background:var(--wine);color:var(--cream)} .stat .symbol{font-size:34px} .stat h2{font-size:38px;margin:8px 0} .stat h3{font-size:22px;margin:0 0 8px} .stat p{margin:0;line-height:1.5}
+.story{display:grid;grid-template-columns:40% 60%;gap:30px;align-items:center;padding:58px 3.5%;background:#fff} .story img{width:100%;max-height:420px;object-fit:cover} .story-copy{padding:10px 2%} .script-title{font-family:Georgia,serif;font-weight:300;font-size:clamp(34px,5vw,58px);text-align:right;line-height:1.05;margin:0 0 65px;color:#161313} .story h2{font-family:Georgia,serif;font-size:clamp(28px,3.5vw,42px);line-height:1.1;margin:0 0 8px;color:#111} .story p{font-family:Georgia,serif;font-size:22px;line-height:1.25;margin:0}
+.section-title{width:max-content;max-width:90%;margin:34px auto 28px;background:var(--wine);color:var(--cream);border-radius:50px;padding:7px 48px;font-family:Georgia,serif;font-size:clamp(28px,3.2vw,42px);font-weight:400;text-align:center}
+.featured{padding:18px 4% 48px} .featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;max-width:1080px;margin:auto} .featured-card{background:var(--cream);border:6px solid var(--wine);border-radius:28px;overflow:hidden;text-align:center;padding:12px;box-shadow:0 3px 0 #d9c9b0} .featured-card img{width:100%;height:290px;object-fit:contain;background:var(--cream)} .featured-card div{background:var(--wine);color:#fff;border-radius:18px;padding:14px 8px} .featured-card h3{font-family:Georgia,serif;font-size:17px;margin:0 0 5px} .featured-card p{font-family:Georgia,serif;margin:0;font-weight:bold}
+.footer{background:linear-gradient(#4b111ce8,#4b111cf0),url('assets/footer-texture.jpg') center/cover;color:var(--gold);padding:30px 4% 18px} .footer-grid{display:grid;grid-template-columns:1.3fr 1.2fr 1fr;gap:35px;max-width:1200px;margin:auto} .footer-logo{width:100px;height:100px;object-fit:contain;border-radius:50%;background:var(--cream);border:2px solid var(--gold);display:block;margin:0 auto 12px} .footer h3{font-family:Georgia,serif;font-size:23px;margin:8px 0 12px} .footer p,.footer a{font-family:Georgia,serif;line-height:1.55} .footer-bottom{border-top:1px solid var(--gold);margin-top:25px;padding-top:18px;text-align:center;font-family:Arial,sans-serif;font-size:14px}
+.social{font-size:25px;letter-spacing:10px;margin-top:18px}
+@media(max-width:800px){.site-header{gap:10px;min-height:72px;padding:8px 12px;flex-wrap:wrap}.logo{width:52px;height:52px}.nav-pill{order:3;width:100%;justify-content:center;margin:0;padding:11px 10px;gap:clamp(10px,4vw,25px);font-size:14px}.contact-cta{padding:11px 14px;font-size:14px}.hero{min-height:320px;background-position:center}.features{grid-template-columns:repeat(2,1fr);gap:25px 12px}.stats{grid-template-columns:1fr}.story{grid-template-columns:1fr;padding:35px 6%}.story img{max-height:330px}.script-title{margin:0 0 25px;text-align:center}.featured-grid{gap:14px}.featured-card{padding:6px;border-width:4px;border-radius:18px}.featured-card img{height:190px}.featured-card h3{font-size:13px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1;text-align:center}}
+@media(max-width:430px){.hero h1{font-size:46px}.hero p{font-size:21px}.featured-grid{grid-template-columns:1fr;max-width:280px}.featured-card img{height:240px}.footer-grid{grid-template-columns:1fr;text-align:center}.footer-grid>div:first-child{grid-column:auto}}
+</style>
 </head>
-<body></body>
+<body>
+<header class="site-header">
+  <a href="index.html" aria-label="Benang Emas"><img class="logo" src="assets/logo.png" alt="Logo Benang Emas"></a>
+  <nav class="nav-pill" aria-label="Navigasi utama">
+    <a href="index.html" class="active">beranda</a>
+    <a href="koleksi.html">koleksi</a>
+    <a href="filosofi.html">filosofi</a>
+    <a href="contact.html">kontak</a>
+  </nav>
+  <a class="contact-cta" href="contact.html">hubungi kami</a>
+</header>
+
+<main>
+  <section id="beranda">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EST. 2006 • PEKANBARU</p>
+        <h1>Benang Emas</h1>
+        <p>sehelai benang<br>sejuta makna</p>
+        <a class="btn" href="koleksi.html">Jelajahi produk</a>
+      </div>
+    </div>
+    <div class="features">
+      <div class="feature"><div class="symbol">❀</div><h3>Motif Khas Melayu</h3><p>Motif dengan nilai budaya Riau.</p></div>
+      <div class="feature"><div class="symbol">◇</div><h3>Buatan tangan berkualitas</h3><p>Dibuat dengan keterampilan tangan.</p></div>
+      <div class="feature"><div class="symbol">♧</div><h3>Pesanan Custom</h3><p>Sesuai motif dan warna pilihan.</p></div>
+      <div class="feature"><div class="symbol">♧</div><h3>Ready Stock &amp; Pre-Order</h3><p>Tersedia produk langsung dan pesanan khusus.</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="symbol">▦</div><h2>2006</h2><h3>Berpengalaman sejak lama</h3><p>Menghadirkan kerajinan khas Melayu Riau sejak tahun 2006.</p></div>
+      <div class="stat dark"><div class="symbol">◎</div><h2>Pasar Internasional</h2><h3>Jangkauan luas</h3><p>Melayani pesanan hingga ke luar negeri.</p></div>
+    </div>
+    <div class="story">
+      <img src="assets/motif.jpg" alt="Kain bermotif songket Melayu">
+      <div class="story-copy">
+        <p class="script-title">Mengenal budaya<br>Melayu</p>
+        <h2>LEBIH DARI SEKADAR MOTIF</h2>
+        <p>Setiap motif memiliki keindahan dan makna yang mencerminkan kekayaan budaya Melayu Riau.</p>
+      </div>
+    </div>
+    <h2 class="section-title">Motif paling disukai</h2>
+    <div class="featured">
+      <div class="featured-grid">
+        <article class="featured-card"><img src="assets/pucuk-rebung-bunga-kianmbang.jpg" alt="Pucuk Rebung Bunga Kianmbang"><div><h3>Pucuk Rebung Bunga Kianmbang</h3><p>Rp 600.000</p></div></article>
+        <article class="featured-card"><img src="assets/pucuk-rebung-naga-menyambar.jpg" alt="Pucuk Rebung Naga Menyambar"><div><h3>Pucuk Rebung Naga Menyambar</h3><p>Rp 600.000</p></div></article>
+        <article class="featured-card"><img src="assets/pucuk-rebung-kaluk-inai.jpg" alt="Pucuk Rebung Kaluk Inai"><div><h3>Pucuk Rebung Kaluk Inai</h3><p>Rp 500.000</p></div></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div><img class="footer-logo" src="assets/logo.png" alt="Logo Benang Emas"><h3>Sehelai Benang Sejuta Makna.</h3><p>Menghadirkan karya kerajinan dengan sentuhan budaya Melayu Riau.</p><div class="social">● ◎ ♪</div></div>
+    <div><h3>Informasi Kontak</h3><p>📍 &nbsp; Pekanbaru, Riau</p><p>☏ &nbsp; +62 815 2014 851</p><p>✉ &nbsp; benangemas.pku@gmail.com</p></div>
+    <div><h3>Navigasi</h3><p><a href="index.html">Beranda</a></p><p><a href="koleksi.html">Koleksi</a></p><p><a href="filosofi.html">Filosofi</a></p><p><a href="contact.html">Kontak</a></p></div>
+  </div>
+  <div class="footer-bottom">© 2026 Benang Emas. All Rights Reserved.</div>
+</footer>
+</body>
 </html>
