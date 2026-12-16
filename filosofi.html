@@ -177,21 +177,44 @@ body {
 }
 .footer > * { position:relative; z-index:1; }
 
+/* ===== RAPIKAN HALAMAN FILOSOFI ===== */
+.page-banner{padding:34px 5% 28px}
+.page-banner h1{font-size:clamp(32px,4.6vw,52px);line-height:1.15;max-width:760px;margin:0 auto}
+.page-banner .banner-sub{max-width:620px;margin:12px auto 0;font-size:clamp(14px,1.6vw,16px);letter-spacing:0;line-height:1.6}
+.motif-list{max-width:1000px;margin:0 auto;padding:32px 4% 44px;background:transparent;display:flex;flex-direction:column;gap:18px}
+.motif-row{grid-template-columns:150px 1fr;gap:26px;align-items:center;min-height:0;padding:18px 22px;background:#fbf5e9;border:1px solid #e3d3b3;border-left:5px solid #d1a33a;border-radius:16px;box-shadow:0 2px 8px #4b101b14}
+.motif-row img{width:150px;height:150px;padding:8px;border-radius:12px;border:1px solid #e3d3b3;background:#fff;object-fit:contain}
+.motif-row h2{font-size:clamp(20px,2.4vw,26px);line-height:1.25;margin:0 0 8px}
+.motif-row p{font-size:15px;line-height:1.7;text-align:left;max-width:none}
+@media(max-width:800px){
+  .motif-list{padding:22px 4% 34px;gap:14px}
+  .motif-row{grid-template-columns:110px 1fr;gap:16px;padding:14px 16px}
+  .motif-row img{width:110px;height:110px;padding:5px}
+  .motif-row p{font-size:14px}
+}
+@media(max-width:520px){
+  .motif-row{grid-template-columns:1fr;gap:12px;text-align:center;border-left-width:1px;border-top:5px solid #d1a33a}
+  .motif-row img{width:150px;height:150px;margin:0 auto}
+  .motif-row h2{font-size:20px}
+  .motif-row p{font-size:14px;line-height:1.65}
+}
 </style>
 </head>
 <body>
 <header class="site-header">
   <a href="index.html" aria-label="Benang Emas"><img class="logo" src="assets/logo.png" alt="Logo Benang Emas"></a>
   <nav class="nav-pill" aria-label="Navigasi utama">
-    <a href="index.html" class="active">Beranda</a>
+    <a href="index.html">Beranda</a>
     <a href="koleksi.html">Koleksi</a>
-    <a href="filosofi.html">Filosofi</a>
+    <a href="filosofi.html" class="active">Filosofi</a>
     <a href="contact.html">Kontak</a>
   </nav>
- 
+  <a class="contact-cta" href="contact.html">hubungi kami</a>
+</header>
+
 <main>
   <section id="filosofi">
-    <div class="page-banner"><p>WARISAN BUDAYA MELAYU RIAU</p><h1>Filosofi di balik setiap motif</h1><p style="margin-top:8px;letter-spacing:0">Mengenal keindahan, makna, dan cerita yang terkandung dalam setiap motif khas Melayu Riau.</p></div>
+    <div class="page-banner"><p>WARISAN BUDAYA MELAYU RIAU</p><h1>Filosofi di balik setiap motif</h1><p class="banner-sub">Mengenal keindahan, makna, dan cerita yang terkandung dalam setiap motif khas Melayu Riau.</p></div>
     <div class="motif-list"><article class="motif-row"><img src="assets/pucuk-rebung-bunga-kianmbang.png" alt="Pucuk Rebung Bunga Kiambang"><div><h2>Pucuk Rebung Bunga Kiambang</h2><p>Motif ini melambangkan kemuliaan sejarah Melayu Pekanbaru, keramahan, kasih sayang, dan keluhuran budi. Menjadi doa agar pemakainya senantiasa memiliki perilaku terhormat, tulus bersyukur, dan tekun berbuat kebaikan.</p></div></article><article class="motif-row"><img src="assets/pucuk-rebung-naga-menyambar.png" alt="Pucuk Rebung Naga Menyamar"><div><h2>Pucuk Rebung Naga Menyamar</h2><p>Motif ini melambangkan kelapangan hati, ketangguhan jiwa, dan keberanian dalam menghadapi kehidupan. Menjadi doa agar pemakainya terhindar dari marabahaya serta memiliki jiwa yang kuat dan penuh kebaikan.</p></div></article><article class="motif-row"><img src="assets/pucuk-rebung-kaluk-inai.png" alt="Pucuk Rebung Kaluk Inai Mawar"><div><h2>Pucuk Rebung Kaluk Inai Mawar</h2><p>Motif ini melambangkan kebijaksanaan, kerendahan hati, dan kelapangan hati dalam menjalani kehidupan. Menjadi doa agar pemakainya selalu berbuat kebaikan, terhindar dari marabahaya, serta mampu menjaga akhlak, maruah, dan kehormatan diri.</p></div></article><article class="motif-row"><img src="assets/lancang-kuning-kaluk-paku.png" alt="Lancang Kuning Kaluk Paku"><div><h2>Lancang Kuning Kaluk Paku</h2><p>Motif ini melambangkan keteguhan prinsip, kebijaksanaan, dan kewibawaan dalam kepemimpinan. Menjadi pengingat agar pemakainya memiliki karakter yang kuat, mampu menghadapi tantangan, serta senantiasa menjaga marwah dan kehormatan dalam kehidupan.</p></div></article><article class="motif-row"><img src="assets/selembayung-selais.png" alt="Selembayung Selais"><div><h2>Selembayung Selais</h2><p>Motif ini melambangkan keharmonisan hidup, kerukunan, dan nilai-nilai ketuhanan. Menjadi doa agar pemakainya memiliki budi pekerti yang baik, mampu menjaga martabat dan adat istiadat Melayu, serta senantiasa berserah diri kepada Sang Pencipta.</p></div></article><article class="motif-row"><img src="assets/bunga-raya.png" alt="Bunga Raya"><div><h2>Bunga Raya</h2><p>Motif ini melambangkan keanggunan, keberanian, dan keluhuran budi pekerti. Menjadi doa agar pemakainya memiliki semangat pantang menyerah, menjaga akhlak, serta membawa energi positif dan kebaikan bagi lingkungan sekitarnya.</p></div></article><article class="motif-row"><img src="assets/tuan-kadi-buih-selari-kiambang.png" alt="Tuan Kadi Buih Selari Kiambang"><div><h2>Tuan Kadi Buih Selari Kiambang</h2><p>Motif ini melambangkan keadilan, perlindungan, dan keluhuran marwah Melayu. Menjadi doa agar pemakainya memiliki budi pekerti yang luhur, senantiasa bersikap adil, serta menjalani kehidupan yang dipenuhi kasih sayang, keberkahan, dan keberuntungan.</p></div></article></div>
   </section>
 </main>
@@ -210,7 +233,7 @@ body {
         </a>
       </div></div>
     <div><h3>Informasi Kontak</h3><p>📍 &nbsp; Pekanbaru, Riau</p><p>☏ &nbsp; +62 815 2014 851</p><p>✉ &nbsp; benangemaspku@gmail.com</p></div>
-    <div><h3>Navigasi</h3><p><a href="beranda.html">Beranda</a></p><p><a href="koleksi.html">Koleksi</a></p><p><a href="filosofi.html">Filosofi</a></p><p><a href="contact.html">Kontak</a></p></div>
+    <div><h3>Navigasi</h3><p><a href="index.html">Beranda</a></p><p><a href="koleksi.html">Koleksi</a></p><p><a href="filosofi.html">Filosofi</a></p><p><a href="contact.html">Kontak</a></p></div>
   </div>
   <div class="footer-bottom">© 2026 Benang Emas. All Rights Reserved.</div>
 </footer>

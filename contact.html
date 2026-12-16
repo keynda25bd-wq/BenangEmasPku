@@ -217,30 +217,52 @@ body {
 }
 .footer > * { position:relative; z-index:1; }
 
+/* ===== RAPIKAN HALAMAN KONTAK ===== */
+.contact-intro{max-width:780px;margin:0 auto;padding:34px 4% 14px;text-align:center}
+.contact-intro h2{font-family:Georgia,serif;font-size:clamp(24px,3.4vw,32px);font-weight:700;margin:0 0 8px;color:#5b1b27}
+.contact-intro p{margin:0;font-size:15px;line-height:1.6}
+.contact-layout{max-width:780px;padding-top:8px;padding-bottom:8px;gap:16px;align-items:stretch}
+.contact-item{display:flex;flex-direction:column;gap:6px;margin:0;padding:18px 20px;background:#f3ead9;border:1px solid #e3d3b3;border-radius:14px;font-size:15px;line-height:1.5;overflow-wrap:anywhere;transition:transform .2s ease,box-shadow .2s ease}
+.contact-item:hover{transform:translateY(-2px);box-shadow:0 4px 12px #4b101b22}
+.ci-label{display:flex;align-items:center;gap:10px;font-weight:700;color:#4b101b}
+.ci-icon{display:inline-flex;align-items:center;justify-content:center;width:26px;font-size:17px}
+.contact-item a{color:#4b1720;padding-left:36px}
+.contact-item a:hover{color:#8b2637;text-decoration:underline;text-underline-offset:3px}
+.map-section{width:min(100% - 32px,780px);margin:18px auto 40px;padding:24px 22px 26px;border-radius:20px}
+.map-section h2{font-size:clamp(22px,3.2vw,28px);font-weight:700;margin:0 0 16px}
+.map-frame{width:100%;max-width:690px;height:clamp(240px,42vw,360px);border-radius:12px}
+.map-section .map-open{margin-top:16px;padding:11px 22px}
+@media(max-width:520px){
+  .contact-layout{grid-template-columns:1fr;gap:12px}
+  .contact-item{padding:15px 16px}
+  .map-section{width:calc(100% - 22px);padding:18px 12px 20px}
+}
 </style>
 </head>
 <body>
 <header class="site-header">
   <a href="index.html" aria-label="Benang Emas"><img class="logo" src="assets/logo.png" alt="Logo Benang Emas"></a>
   <nav class="nav-pill" aria-label="Navigasi utama">
-    <a href="index.html" class="active">Beranda</a>
+    <a href="index.html">Beranda</a>
     <a href="koleksi.html">Koleksi</a>
     <a href="filosofi.html">Filosofi</a>
-    <a href="contact.html">Kontak</a>
+    <a href="contact.html" class="active">Kontak</a>
   </nav>
- 
+  <a class="contact-cta" href="contact.html">hubungi kami</a>
+</header>
+
 <main>
   <section id="kontak">
     <div class="page-banner"><p>BENANG EMAS • PEKANBARU</p><h1>Hubungi Kami</h1><p style="margin-top:8px;letter-spacing:0">Kami siap membantu Anda mengenal dan mendapatkan karya Benang Emas.</p></div>
-    <div style="max-width:1100px;margin:auto;padding:22px 3% 8px">
-      <h2 style="font-family:Georgia,serif;font-size:30px;font-weight:400;margin:0 0 5px">Kami Siap Membantu Anda</h2>
-      <p style="margin:0 0 12px;font-size:14px">Silakan hubungi kami melalui informasi berikut untuk bertanya atau melakukan pemesanan.</p>
+    <div class="contact-intro">
+      <h2>Kami Siap Membantu Anda</h2>
+      <p>Silakan hubungi kami melalui informasi berikut untuk bertanya atau melakukan pemesanan.</p>
     </div>
-    <div class="contact-layout" style="padding-top:0">
-      <div class="contact-item">📍 &nbsp; <strong>Alamat</strong><br><a href="https://maps.app.goo.gl/CLHtYgAjPE2wiMvR9" target="_blank" rel="noopener noreferrer">Lihat lokasi Benang Emas di Google Maps</a></div>
-      <div class="contact-item">☏ &nbsp; <strong>WhatsApp</strong><br><a href="https://wa.me/628152014851">+62 815 2014 851</a></div>
-      <div class="contact-item">✉ &nbsp; <strong>Email</strong><br><a href="mailto:benangemas.pku@gmail.com">benangemaspku@gmail.com</a></div>
-      <div class="contact-item">◎ &nbsp; <strong>Media Sosial</strong><br><a href="https://www.instagram.com/benangemaspku?dmpr=MW8yeGQ0cW4wbGZ6dA==">@Benangemaspku</a></div>
+    <div class="contact-layout">
+      <div class="contact-item"><span class="ci-label"><span class="ci-icon" aria-hidden="true">📍</span>Alamat</span><a href="https://maps.app.goo.gl/CLHtYgAjPE2wiMvR9" target="_blank" rel="noopener noreferrer">Lihat lokasi Benang Emas di Google Maps</a></div>
+      <div class="contact-item"><span class="ci-label"><span class="ci-icon" aria-hidden="true">☏</span>WhatsApp</span><a href="https://wa.me/628152014851" target="_blank" rel="noopener noreferrer">+62 815 2014 851</a></div>
+      <div class="contact-item"><span class="ci-label"><span class="ci-icon" aria-hidden="true">✉</span>Email</span><a href="mailto:benangemas.pku@gmail.com">benangemaspku@gmail.com</a></div>
+      <div class="contact-item"><span class="ci-label"><span class="ci-icon" aria-hidden="true">◎</span>Media Sosial</span><a href="https://www.instagram.com/benangemaspku?dmpr=MW8yeGQ0cW4wbGZ6dA==" target="_blank" rel="noopener noreferrer">@Benangemaspku</a></div>
     </div>
     <div class="map-section">
       <h2>Temukan Lokasi Kami</h2>
@@ -269,7 +291,7 @@ body {
         </a>
       </div></div>
     <div><h3>Informasi Kontak</h3><p>📍 &nbsp; Pekanbaru, Riau</p><p>☏ &nbsp; +62 815 2014 851</p><p>✉ &nbsp; benangemaspku@gmail.com</p></div>
-    <div><h3>Navigasi</h3><p><a href="beranda.html">Beranda</a></p><p><a href="koleksi.html">Koleksi</a></p><p><a href="filosofi.html">Filosofi</a></p><p><a href="contact.html">Kontak</a></p></div>
+    <div><h3>Navigasi</h3><p><a href="index.html">Beranda</a></p><p><a href="koleksi.html">Koleksi</a></p><p><a href="filosofi.html">Filosofi</a></p><p><a href="contact.html">Kontak</a></p></div>
   </div>
   <div class="footer-bottom">© 2026 Benang Emas. All Rights Reserved.</div>
 </footer>
